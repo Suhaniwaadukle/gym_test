@@ -1,0 +1,42 @@
+name: gym_test
+description: "A new Flutter project."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+dependencies:
+  flutter:
+    sdk: flutter
+  get: ^4.7.2
+  animations: ^2.0.11
+  stylish_bottom_bar: ^1.1.1
+  flutter_rating_bar: ^4.0.1
+  smooth_page_indicator: ^1.2.1
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/images/protein/protein1/
+    - assets/images/protein/protein2/
+    - assets/images/protein/protein3/
+    - assets/images/protein/protein4/
+    - assets/images/protein/protein5/
+    - assets/images/protein/protein6/
+    - assets/images/protein/protein7/
+    - assets/images/fitness/fitness1/
+    - assets/images/fitness/fitness2/
+    - assets/images/apperal/apperal1/
+    - assets/images/apperal/apperal2/
+    - assets/images/apperal/apperal3/
+    - assets/images/apperal/apperal4/
+    - assets/images/apperal/apperal5/
+    - assets/images/workout/
+
